@@ -5,7 +5,7 @@
 - rotation speed: fixed speed
   - acceleration value: 140
 - link sensitivity with resolution: off
-- sensitivity switch: gradually switch while ads
+- sensitivity switch: switch while opening ads
 
 ## Sensitivity
 

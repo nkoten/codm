@@ -11,6 +11,7 @@ import CodmSensiFinder from './pages/CodmSensiFinder.jsx';
 import CodmProManual from './pages/CodmProManual.jsx';
 import CodmProAcademy from './pages/CodmProAcademy.jsx';
 import DamascoSkinTracker from './pages/DamascoSkinTracker.jsx';
+import NKConfig from './pages/NKConfig.jsx';
 
 /* --- render list --- */
 const renderList = [

@@ -10,6 +10,7 @@ import About from './pages/About.jsx';
 import CodmSensiFinder from './pages/CodmSensiFinder.jsx';
 import CodmProManual from './pages/CodmProManual.jsx';
 import CodmProAcademy from './pages/CodmProAcademy.jsx';
+import DamascoSkinTracker from './pages/DamascoSkinTracker.jsx';
 
 /* --- render list --- */
 const renderList = [
@@ -18,6 +19,12 @@ const renderList = [
   { Element: CodmSensiFinder, path: '/sensi-finder', label: 'sensi finder' },
   { Element: CodmProManual, path: '/pro-manual', label: 'pro manual' },
   { Element: CodmProAcademy, path: '/pro-academy', label: 'pro academia' },
+  {
+    Element: DamascoSkinTracker,
+    path: '/get-damasco-skin',
+    label: 'pegar damasco',
+  },
+  { Element: NKConfig, path: '/nkconfig', label: 'nkconfig' },
 ];
 
 /* --- componentes internos --- */
